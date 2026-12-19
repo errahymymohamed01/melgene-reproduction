@@ -1,0 +1,6 @@
+predicted_gene,top_supporting_known_genes,affinity_full,affinity_masked
+PIK3CA,"PTEN (0.00), KRAS (0.00), BRAF (0.00), CA2 (0.00), GPC3 (0.00)",0.27,0.27
+ATP7B,"FATE1 (0.00), PGD (0.00), MIR122 (0.00), HHIP (0.00), RPS6 (0.00)",0.333,0.333
+HMOX1,"TNF (0.00), IL6 (0.00), MMP9 (0.00), SOD2 (0.00), TGFB1 (0.00)",0.479,0.479
+CCND1,"ATM (0.00), SCD (0.00), PKP1 (0.00), SERPINA4 (0.00), PPARG (0.00)",0.452,0.452
+CAV1,"SCD (0.00), SERPINA4 (0.00), PKP1 (0.00), CA2 (0.00), HFE (0.00)",0.317,0.317

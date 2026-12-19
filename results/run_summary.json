@@ -1,0 +1,179 @@
+{
+  "quick": false,
+  "timings_s": {
+    "pretrain_base_models": 13933.4,
+    "melgene_training": 41.8,
+    "total": 14049.1
+  },
+  "performance": {
+    "KDGene": {
+      "HR@1": 0.194,
+      "HR@3": 0.307,
+      "HR@10": 0.428,
+      "HR@50": 0.574,
+      "MAP@1": 0.194,
+      "MAP@3": 0.275,
+      "MAP@10": 0.325,
+      "MAP@50": 0.345
+    },
+    "ComplEx": {
+      "HR@1": 0.147,
+      "HR@3": 0.235,
+      "HR@10": 0.339,
+      "HR@50": 0.501,
+      "MAP@1": 0.147,
+      "MAP@3": 0.203,
+      "MAP@10": 0.233,
+      "MAP@50": 0.248
+    },
+    "Average (equal weights)": {
+      "HR@1": 0.183,
+      "HR@3": 0.286,
+      "HR@10": 0.402,
+      "HR@50": 0.566,
+      "MAP@1": 0.183,
+      "MAP@3": 0.255,
+      "MAP@10": 0.296,
+      "MAP@50": 0.315
+    },
+    "MELGene": {
+      "HR@1": 0.194,
+      "HR@3": 0.307,
+      "HR@10": 0.428,
+      "HR@50": 0.574,
+      "MAP@1": 0.194,
+      "MAP@3": 0.275,
+      "MAP@10": 0.325,
+      "MAP@50": 0.345
+    }
+  },
+  "case": {
+    "lung cancer": {
+      "literature_precision": 1.0,
+      "test_genes_hit": 1,
+      "top_genes": [
+        "HRAS",
+        "TP53",
+        "BRAF",
+        "NRAS",
+        "CASP8",
+        "NOTCH1",
+        "STK11",
+        "CTNNB1",
+        "APC",
+        "MYC",
+        "EPHX1",
+        "BAP1",
+        "PTEN",
+        "SFTPB",
+        "TERC",
+        "BRCA2",
+        "CDKN2A",
+        "MLH1",
+        "AKT1",
+        "CCND1"
+      ]
+    },
+    "gastric cancer": {
+      "literature_precision": 0.85,
+      "test_genes_hit": 4,
+      "top_genes": [
+        "SOD2",
+        "APC",
+        "PTEN",
+        "SDHD",
+        "BCL2",
+        "GSTM1",
+        "RET",
+        "MSH2",
+        "TNFSF10",
+        "WT1",
+        "NFE2L2",
+        "NF1",
+        "NQO1",
+        "CSF3",
+        "KIT",
+        "VEGFA",
+        "NDRG1",
+        "CYP1B1",
+        "MMP9",
+        "GPX1"
+      ]
+    },
+    "liver cancer": {
+      "literature_precision": 0.9,
+      "test_genes_hit": 4,
+      "top_genes": [
+        "PIK3CA",
+        "ATP7B",
+        "HMOX1",
+        "CCND1",
+        "CAV1",
+        "VEGFA",
+        "TERT",
+        "CYP19A1",
+        "CTGF",
+        "SERPINE1",
+        "CSF3",
+        "NQO1",
+        "CYP2A6",
+        "HRAS",
+        "APOE",
+        "IGF1",
+        "STAT3",
+        "AHR",
+        "NRAS",
+        "IL10"
+      ]
+    }
+  },
+  "ppi": {
+    "lung cancer": {
+      "observed": 40,
+      "random_mean": 0.533,
+      "empirical_p": 0.000999000999000999
+    },
+    "gastric cancer": {
+      "observed": 7,
+      "random_mean": 0.49,
+      "empirical_p": 0.001998001998001998
+    },
+    "liver cancer": {
+      "observed": 20,
+      "random_mean": 0.577,
+      "empirical_p": 0.000999000999000999
+    }
+  },
+  "kegg": {
+    "lung cancer": {
+      "pathways_in_cancer_in_top10": true,
+      "significant_pathways": 111
+    },
+    "gastric cancer": {
+      "pathways_in_cancer_in_top10": true,
+      "significant_pathways": 44
+    },
+    "liver cancer": {
+      "pathways_in_cancer_in_top10": true,
+      "significant_pathways": 109
+    }
+  },
+  "mean_weights_kdgene_complex": [
+    7.696599960327148,
+    0.0
+  ],
+  "config": {
+    "QUICK": false,
+    "DIM": 1000,
+    "BASE_EPOCHS": 100,
+    "MEL_EPOCHS": 3,
+    "TRAIN_FRAC": 1.0,
+    "TOPK_CASE": 20,
+    "N_PERM": 1000,
+    "FOLD": 1,
+    "EXTRA_KG": [
+      "disease-symptom"
+    ],
+    "device": "cuda"
+  }
+}

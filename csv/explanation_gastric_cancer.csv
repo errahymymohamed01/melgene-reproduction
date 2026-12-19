@@ -1,0 +1,6 @@
+predicted_gene,top_supporting_known_genes,affinity_full,affinity_masked
+SOD2,"TNF (0.00), IL6 (0.00), PTGS2 (0.00), NOS3 (0.00), IL1B (0.00)",0.408,0.408
+APC,"CAV1 (0.00), NRAS (0.00), ERCC1 (0.00), MYC (0.00), ATM (0.00)",0.388,0.388
+PTEN,"PIK3CA (0.00), AKT1 (0.00), NDUFV1 (0.00), PTPRG (0.00), XRCC1 (0.00)",0.203,0.203
+SDHD,"NT5E (0.00), HOXA2 (0.00), XRCC1 (0.00), MET (0.00), TGFA (0.00)",0.211,0.211
+BCL2,"NOS3 (0.00), IL6 (0.00), IL1B (0.00), TNF (0.00), FGFR3 (0.00)",0.48,0.48

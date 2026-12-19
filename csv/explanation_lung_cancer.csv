@@ -1,0 +1,6 @@
+predicted_gene,top_supporting_known_genes,affinity_full,affinity_masked
+HRAS,"DLEC1 (0.00), EGFR (0.00), SFTPC (0.00), TERT (0.00), RASSF1 (0.00)",0.422,0.422
+TP53,"EGFR (0.00), ERBB2 (0.00), SFTPC (0.00), DLEC1 (0.00), TERT (0.00)",0.49,0.49
+BRAF,"EGFR (0.00), SFTPC (0.00), TERT (0.00), DLEC1 (0.00), PPP2R1B (0.00)",0.378,0.378
+NRAS,"PIK3CA (0.00), DLEC1 (0.00), SFTPC (0.00), EGFR (0.00), RASSF1 (0.00)",0.402,0.402
+CASP8,"DLEC1 (0.00), EGFR (0.00), SFTPC (0.00), TERT (0.00), PPP2R1B (0.00)",0.533,0.533
